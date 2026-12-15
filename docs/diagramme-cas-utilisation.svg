@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="530" viewBox="0 0 1120 530" role="img" aria-labelledby="titre description">
+  <title id="titre">Diagramme de cas d’utilisation UML du snack-traiteur de M. Payet</title>
+  <desc id="description">Le système contient huit cas d’utilisation. Le client et M. Payet sont reliés aux cas qui les concernent par des traits pleins. La flèche en pointillés part de Traiter une demande et pointe vers Notifier le client par e-mail. Le service d’envoi d’e-mails participe à cette notification.</desc>
+  <defs>
+    <g id="acteur">
+      <circle cy="-29" r="10" fill="#ffffff"/>
+      <path d="M0 -19 V12 M-24 -7 H24 M0 12 L-17 33 M0 12 L17 33"/>
+    </g>
+  </defs>
+  <rect width="1120" height="530" fill="#ffffff"/>
+  <rect x="172" y="24" width="776" height="390" fill="#ffffff" stroke="#1b2430" stroke-width="1.8"/>
+  <text x="560" y="51" fill="#1b2430" font-family="Arial, sans-serif" font-size="21" font-weight="bold" text-anchor="middle">Site de réservation du snack-traiteur</text>
+
+  <!-- Associations entre les acteurs et les cas d’utilisation. -->
+  <g fill="none" stroke="#1b2430" stroke-width="1.7" stroke-linecap="round">
+    <path d="M103 216 L200 103 M103 216 L200 189 M103 216 L200 275 M103 216 L200 361"/>
+    <path d="M1017 216 L920 103 M1017 216 L920 189 M1017 216 L920 275 M1017 216 L920 361"/>
+    <path d="M356 391 V436"/>
+  </g>
+
+  <g fill="#ffffff" stroke="#1b2430" stroke-width="1.8">
+    <ellipse id="CU01" cx="356" cy="103" rx="156" ry="30"/>
+    <ellipse id="CU02" cx="356" cy="189" rx="156" ry="30"/>
+    <ellipse id="CU03" cx="356" cy="275" rx="156" ry="30"/>
+    <ellipse id="CU04" cx="356" cy="361" rx="156" ry="30"/>
+    <ellipse id="CU05" cx="764" cy="103" rx="156" ry="30"/>
+    <ellipse id="CU06" cx="764" cy="189" rx="156" ry="30"/>
+    <ellipse id="CU07" cx="764" cy="275" rx="156" ry="30"/>
+    <ellipse id="CU08" cx="764" cy="361" rx="156" ry="30"/>
+  </g>
+  <g fill="#1b2430" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">
+    <text x="356" y="108">Consulter le menu du jour</text>
+    <text x="356" y="194">Demander une réservation</text>
+    <text x="356" y="280">Suivre sa réservation</text>
+    <text x="356" y="366">Notifier le client par e-mail</text>
+    <text x="764" y="108">Se connecter à l’espace de gestion</text>
+    <text x="764" y="194">Gérer le menu et la disponibilité</text>
+    <text x="764" y="280">Consulter les demandes</text>
+    <text x="764" y="366">Traiter une demande</text>
+  </g>
+
+  <!-- La flèche part du cas qui inclut et pointe vers le cas inclus. -->
+  <g fill="none" stroke="#1b2430" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M608 361 H512" stroke-dasharray="6 4"/>
+    <path d="M523 355 L512 361 L523 367"/>
+  </g>
+  <text x="560" y="347" fill="#1b2430" font-family="Arial, sans-serif" font-size="15" text-anchor="middle">«include»</text>
+
+  <g fill="none" stroke="#1b2430" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#acteur" x="79" y="223"/>
+    <use href="#acteur" x="1041" y="223"/>
+    <use href="#acteur" x="356" y="475"/>
+  </g>
+  <g fill="#1b2430" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">
+    <text x="79" y="281">Client du snack</text>
+    <text x="1041" y="281">M. Payet</text>
+    <text x="356" y="524">Service d’envoi d’e-mails</text>
+  </g>
+</svg>
